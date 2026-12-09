@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - docs-add CLAUDE.md agent guidance(pr [#268])
 - ci-verify commit signatures on pull requests(pr [#269])
 - ci-add verify-signatures policy(pr [#270])
+- ci-fail verify job on external contributors(pr [#271])
 
 ### Security
 
@@ -620,6 +621,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#269]: https://github.com/digital-prstv/jrussell.ie/pull/269
 [#270]: https://github.com/digital-prstv/jrussell.ie/pull/270
 [#266]: https://github.com/digital-prstv/jrussell.ie/pull/266
+[#271]: https://github.com/digital-prstv/jrussell.ie/pull/271
 [Unreleased]: https://github.com/digital-prstv/jrussell.ie/compare/v1.10.0...HEAD
 [1.10.0]: https://github.com/digital-prstv/jrussell.ie/compare/v1.9.7...v1.10.0
 [1.9.7]: https://github.com/digital-prstv/jrussell.ie/compare/v1.9.6...v1.9.7
