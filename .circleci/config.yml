@@ -2,7 +2,7 @@ version: 2.1
 
 orbs:
   zola: jerus-org/zola@1.3.1
-  toolkit: digital-prstv/circleci-toolkit@7.3.0
+  toolkit: digital-prstv/circleci-toolkit@8.1.1
 
 jobs:
   bluesky_draft:
@@ -31,6 +31,26 @@ jobs:
 workflows:
   validation:
     jobs:
+      # Signature verification for trusted PRs (with write access for comments)
+      - toolkit/verify_commit_signatures:
+          name: verify_commit_signatures_trusted
+          context: bot-check
+          post_comment: true
+          update_pcu: false
+          filters:
+            branches:
+              ignore:
+                - main
+                - /pull\/[0-9]+/
+      # Signature verification for forked PRs (read-only, no comments)
+      - toolkit/verify_commit_signatures:
+          name: verify_commit_signatures_forked
+          post_comment: false
+          update_pcu: false
+          filters:
+            branches:
+              only: /pull\/[0-9]+/
+
       # Website build — validate on PR branches
       - zola/build:
           zola_version: 0.19.2
