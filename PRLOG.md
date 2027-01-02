@@ -25,6 +25,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Dependencies: update dependency zola to v1.3.2(pr [#266])
 - Dependencies: update dependency toolkit to v9(pr [#273])
 - Dependencies: update dependency toolkit to v9.0.1(pr [#274])
+- Dependencies: update dependency toolkit to v9.1.0(pr [#275])
 
 ## [1.10.0] - 2026-07-17
 
@@ -626,6 +627,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#271]: https://github.com/digital-prstv/jrussell.ie/pull/271
 [#273]: https://github.com/digital-prstv/jrussell.ie/pull/273
 [#274]: https://github.com/digital-prstv/jrussell.ie/pull/274
+[#275]: https://github.com/digital-prstv/jrussell.ie/pull/275
 [Unreleased]: https://github.com/digital-prstv/jrussell.ie/compare/v1.10.0...HEAD
 [1.10.0]: https://github.com/digital-prstv/jrussell.ie/compare/v1.9.7...v1.10.0
 [1.9.7]: https://github.com/digital-prstv/jrussell.ie/compare/v1.9.6...v1.9.7
